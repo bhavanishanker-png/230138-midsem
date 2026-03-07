@@ -1,0 +1,42 @@
+[
+  {
+    "task_tag": "Task 3.2",
+    "prompt": "Suggest a failure mode for the method.",
+    "llm_response_summary": "Nonlinear data like circles.",
+    "code_used_verbatim": false,
+    "student_modification": "Used make_circles, explained why.",
+    "timestamp": "2026-03-08T15:15:00+05:30"
+  },
+  {
+    "task_tag": "Task 3.2",
+    "prompt": "How to demonstrate failure in code?",
+    "llm_response_summary": "Fit linear SVM on nonlinear data.",
+    "code_used_verbatim": false,
+    "student_modification": "Plotted poor boundary, compared metrics.",
+    "timestamp": "2026-03-08T16:30:00+05:30"
+  },
+  {
+    "task_tag": "Task 3.2",
+    "prompt": "Explain failure linking to assumption.",
+    "llm_response_summary": "Violates linear separability from Task 1.2.",
+    "code_used_verbatim": false,
+    "student_modification": "Wrote 5-7 sentences.",
+    "timestamp": "2026-03-08T17:45:00+05:30"
+  },
+  {
+    "task_tag": "Task 3.2",
+    "prompt": "Suggest modification to address failure.",
+    "llm_response_summary": "Use kernel trick.",
+    "code_used_verbatim": false,
+    "student_modification": "One sentence on RBF kernel.",
+    "timestamp": "2026-03-08T19:00:00+05:30"
+  },
+  {
+    "task_tag": "Task 3.2",
+    "prompt": "Visualize the failure mode.",
+    "llm_response_summary": "Plot with confusion matrix.",
+    "code_used_verbatim": false,
+    "student_modification": "Saved to results/.",
+    "timestamp": "2026-03-08T20:15:00+05:30"
+  }
+]

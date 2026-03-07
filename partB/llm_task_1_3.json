@@ -1,0 +1,42 @@
+[
+  {
+    "task_tag": "Task 1.3",
+    "prompt": "What's the main baseline in the paper and its limitation?",
+    "llm_response_summary": "Standard SVM, lacks probabilistic outputs; ad-hoc like Platt.",
+    "code_used_verbatim": false,
+    "student_modification": "Named C-SVM, explained limitation in own words.",
+    "timestamp": "2026-03-06T09:00:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.3",
+    "prompt": "How does the proposed method improve over the baseline?",
+    "llm_response_summary": "Provides principled probabilistic model via ML.",
+    "code_used_verbatim": false,
+    "student_modification": "Added detail on reparametrization similar to ν-SVM.",
+    "timestamp": "2026-03-06T10:15:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.3",
+    "prompt": "Scenario where proposed doesn't outperform baseline?",
+    "llm_response_summary": "Imbalanced classes or nonlinear data.",
+    "code_used_verbatim": false,
+    "student_modification": "Chose nonlinear, inferred from linear assumption.",
+    "timestamp": "2026-03-06T11:30:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.3",
+    "prompt": "Compare to other methods like Sollich or Grandvalet.",
+    "llm_response_summary": "Paper critiques them as unsatisfactory.",
+    "code_used_verbatim": false,
+    "student_modification": "Included in limitation explanation.",
+    "timestamp": "2026-03-06T12:45:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.3",
+    "prompt": "Keep answers concise and specific.",
+    "llm_response_summary": "Advised avoiding generic family descriptions.",
+    "code_used_verbatim": false,
+    "student_modification": "Ensured my response is paper-specific.",
+    "timestamp": "2026-03-06T14:00:00+05:30"
+  }
+]

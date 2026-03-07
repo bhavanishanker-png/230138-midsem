@@ -1,0 +1,42 @@
+[
+  {
+    "task_tag": "Task 1.1",
+    "prompt": "Can you explain the main idea of the SVM as probabilistic model paper? How do they reparametrize the SVM without bias term?",
+    "llm_response_summary": "Outlined the reparametrization where w = τ u with ||u||=1, and how it leads to a semi-parametric density.",
+    "code_used_verbatim": false,
+    "student_modification": "Used this to structure my steps, but added details from Section 2 about hinge loss.",
+    "timestamp": "2026-03-05T09:45:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.1",
+    "prompt": "What are the key steps in the method from input data to the final Bayes classifier in the paper?",
+    "llm_response_summary": "Broke down into 6 steps: data setup, SVM definition, risk minimization, probabilistic model, ML estimation, classifier.",
+    "code_used_verbatim": false,
+    "student_modification": "Adapted to 7 steps, included references to equations like Eq 4.",
+    "timestamp": "2026-03-05T11:00:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.1",
+    "prompt": "Why is the h(x) function radial in the probabilistic model? Reference the theorem.",
+    "llm_response_summary": "Explained Theorem 1 for u-invariance and integrability.",
+    "code_used_verbatim": false,
+    "student_modification": "Incorporated into Step 3, noted how it ensures Z independent of u.",
+    "timestamp": "2026-03-05T12:15:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.1",
+    "prompt": "Help with the final summary sentence: problem solved and claimed improvement.",
+    "llm_response_summary": "Problem: no probabilistic view for SVM; improvement: principled ML equivalence over ad-hoc methods.",
+    "code_used_verbatim": false,
+    "student_modification": "Reworded to emphasize the generative aspect mentioned in abstract.",
+    "timestamp": "2026-03-05T13:30:00+05:30"
+  },
+  {
+    "task_tag": "Task 1.1",
+    "prompt": "How to reference sections/equations in my step descriptions?",
+    "llm_response_summary": "Suggested using Eq./Section numbers directly from paper.",
+    "code_used_verbatim": false,
+    "student_modification": "Applied to all steps, added purpose explanations in my words.",
+    "timestamp": "2026-03-05T14:45:00+05:30"
+  }
+]

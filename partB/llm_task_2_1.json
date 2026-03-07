@@ -1,0 +1,42 @@
+[
+  {
+    "task_tag": "Task 2.1",
+    "prompt": "Suggest a toy dataset for binary classification in SVM paper.",
+    "llm_response_summary": "Recommended sklearn.make_classification with 2 features.",
+    "code_used_verbatim": false,
+    "student_modification": "Adjusted parameters for separability, justified choice.",
+    "timestamp": "2026-03-06T15:15:00+05:30"
+  },
+  {
+    "task_tag": "Task 2.1",
+    "prompt": "Why choose this dataset over Iris for the paper?",
+    "llm_response_summary": "Better for visualization, matches linear assumption.",
+    "code_used_verbatim": false,
+    "student_modification": "Wrote 3-5 sentences, noted limitations vs paper's theory.",
+    "timestamp": "2026-03-06T16:30:00+05:30"
+  },
+  {
+    "task_tag": "Task 2.1",
+    "prompt": "Preprocessing steps needed for the toy data?",
+    "llm_response_summary": "Scaling and train-test split.",
+    "code_used_verbatim": false,
+    "student_modification": "Documented in markdown, used StandardScaler.",
+    "timestamp": "2026-03-06T17:45:00+05:30"
+  },
+  {
+    "task_tag": "Task 2.1",
+    "prompt": "Ensure at least 100 samples and 2 features.",
+    "llm_response_summary": "Confirmed with n_samples=200.",
+    "code_used_verbatim": false,
+    "student_modification": "Set to 150, added to justification.",
+    "timestamp": "2026-03-06T19:00:00+05:30"
+  },
+  {
+    "task_tag": "Task 2.1",
+    "prompt": "Is make_blobs better for clustering aspect?",
+    "llm_response_summary": "No, stick to classification for paper focus.",
+    "code_used_verbatim": false,
+    "student_modification": "Decided on make_classification.",
+    "timestamp": "2026-03-06T20:15:00+05:30"
+  }
+]
