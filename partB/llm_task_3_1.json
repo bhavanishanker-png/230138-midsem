@@ -1,42 +1,58 @@
-[
-  {
-    "task_tag": "Task 3.1",
-    "prompt": "Suggest two components to ablate in SVM paper.",
-    "llm_response_summary": "Ablate regularization and hinge margin.",
-    "code_used_verbatim": false,
-    "student_modification": "Chose those, explained roles from paper.",
-    "timestamp": "2026-03-08T09:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 3.1",
-    "prompt": "How to ablate regularization in code?",
-    "llm_response_summary": "Set large C in LinearSVC.",
-    "code_used_verbatim": false,
-    "student_modification": "Compared with normal, plotted boundaries.",
-    "timestamp": "2026-03-08T10:15:00+05:30"
-  },
-  {
-    "task_tag": "Task 3.1",
-    "prompt": "Ablate margin: use Perceptron?",
-    "llm_response_summary": "Yes, as proxy without margin.",
-    "code_used_verbatim": false,
-    "student_modification": "Implemented, interpreted performance drop.",
-    "timestamp": "2026-03-08T11:30:00+05:30"
-  },
-  {
-    "task_tag": "Task 3.1",
-    "prompt": "Interpretation paragraphs for ablations.",
-    "llm_response_summary": "5-7 sentences discussing impact.",
-    "code_used_verbatim": false,
-    "student_modification": "Wrote linking to contributions.",
-    "timestamp": "2026-03-08T12:45:00+05:30"
-  },
-  {
-    "task_tag": "Task 3.1",
-    "prompt": "Visualize ablation comparisons.",
-    "llm_response_summary": "Side-by-side plots or table.",
-    "code_used_verbatim": false,
-    "student_modification": "Saved images to results/.",
-    "timestamp": "2026-03-08T14:00:00+05:30"
+{
+  "task_tag": "Task 3.1",
+  "interactions": [
+    {
+      "task_tag": "Task 3.1",
+      "prompt": "Suggest two components to ablate in SVM paper.",
+      "llm_response_summary": "Ablate regularization and hinge margin.",
+      "code_used_verbatim": false,
+      "student_modification": "Chose those, explained roles from paper.",
+      "timestamp": "2026-03-08T09:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 3.1",
+      "prompt": "How to ablate regularization in code?",
+      "llm_response_summary": "Set large C in LinearSVC.",
+      "code_used_verbatim": false,
+      "student_modification": "Compared with normal, plotted boundaries.",
+      "timestamp": "2026-03-08T10:15:00+05:30"
+    },
+    {
+      "task_tag": "Task 3.1",
+      "prompt": "Ablate margin: use Perceptron?",
+      "llm_response_summary": "Yes, as proxy without margin.",
+      "code_used_verbatim": false,
+      "student_modification": "Implemented, interpreted performance drop.",
+      "timestamp": "2026-03-08T11:30:00+05:30"
+    },
+    {
+      "task_tag": "Task 3.1",
+      "prompt": "Interpretation paragraphs for ablations.",
+      "llm_response_summary": "5-7 sentences discussing impact.",
+      "code_used_verbatim": false,
+      "student_modification": "Wrote linking to contributions.",
+      "timestamp": "2026-03-08T12:45:00+05:30"
+    },
+    {
+      "task_tag": "Task 3.1",
+      "prompt": "Visualize ablation comparisons.",
+      "llm_response_summary": "Side-by-side plots or table.",
+      "code_used_verbatim": false,
+      "student_modification": "Saved images to results/.",
+      "timestamp": "2026-03-08T14:00:00+05:30"
+    }
+  ],
+  "top_5_prompts": [
+    "Suggest two components to ablate in SVM paper.",
+    "How to ablate regularization in code?",
+    "Ablate margin: use Perceptron?",
+    "Interpretation paragraphs for ablations.",
+    "Visualize ablation comparisons."
+  ],
+  "student_verification": {
+    "declaration": "I verify that all LLM interactions for Task 3.1 are logged above. All outputs were reviewed and adapted before use.",
+    "student_name": "Bhavani Shanker",
+    "roll_number": "230138",
+    "date": "2026-03-11"
   }
-]
+}

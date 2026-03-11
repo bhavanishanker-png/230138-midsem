@@ -1,42 +1,58 @@
-[
-  {
-    "task_tag": "Task 4.2",
-    "prompt": "Fix convergence warning in LinearSVC.",
-    "llm_response_summary": "Increase max_iter to 10000.",
-    "code_used_verbatim": false,
-    "student_modification": "Applied for large C cases.",
-    "timestamp": "2026-03-09T15:15:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.2",
-    "prompt": "Improve seaborn heatmap annotations.",
-    "llm_response_summary": "Use annot_kws={'size': 14}.",
-    "code_used_verbatim": false,
-    "student_modification": "Fixed in confusion matrix plots.",
-    "timestamp": "2026-03-09T16:30:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.2",
-    "prompt": "JSON structure for LLM disclosure.",
-    "llm_response_summary": "Array of interactions per file.",
-    "code_used_verbatim": false,
-    "student_modification": "Followed for all tasks.",
-    "timestamp": "2026-03-09T17:45:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.2",
-    "prompt": "Select top 5 prompts for each file.",
-    "llm_response_summary": "Choose relevant ones.",
-    "code_used_verbatim": false,
-    "student_modification": "Included in JSON files.",
-    "timestamp": "2026-03-09T19:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.2",
-    "prompt": "Declaration statement example.",
-    "llm_response_summary": "Standard template for verification.",
-    "code_used_verbatim": false,
-    "student_modification": "Added to each file.",
-    "timestamp": "2026-03-09T20:15:00+05:30"
+{
+  "task_tag": "Task 4.2",
+  "interactions": [
+    {
+      "task_tag": "Task 4.2",
+      "prompt": "Fix convergence warning in LinearSVC.",
+      "llm_response_summary": "Increase max_iter to 10000.",
+      "code_used_verbatim": false,
+      "student_modification": "Applied for large C cases.",
+      "timestamp": "2026-03-09T15:15:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.2",
+      "prompt": "Improve seaborn heatmap annotations.",
+      "llm_response_summary": "Use annot_kws={'size': 14}.",
+      "code_used_verbatim": false,
+      "student_modification": "Fixed in confusion matrix plots.",
+      "timestamp": "2026-03-09T16:30:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.2",
+      "prompt": "JSON structure for LLM disclosure.",
+      "llm_response_summary": "Array of interactions per file.",
+      "code_used_verbatim": false,
+      "student_modification": "Followed for all tasks.",
+      "timestamp": "2026-03-09T17:45:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.2",
+      "prompt": "Select top 5 prompts for each file.",
+      "llm_response_summary": "Choose relevant ones.",
+      "code_used_verbatim": false,
+      "student_modification": "Included in JSON files.",
+      "timestamp": "2026-03-09T19:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.2",
+      "prompt": "Declaration statement example.",
+      "llm_response_summary": "Standard template for verification.",
+      "code_used_verbatim": false,
+      "student_modification": "Added to each file.",
+      "timestamp": "2026-03-09T20:15:00+05:30"
+    }
+  ],
+  "top_5_prompts": [
+    "Fix convergence warning in LinearSVC.",
+    "Improve seaborn heatmap annotations.",
+    "JSON structure for LLM disclosure.",
+    "Select top 5 prompts for each file.",
+    "Declaration statement example."
+  ],
+  "student_verification": {
+    "declaration": "I verify that all LLM interactions for Task 4.2 are logged above. All outputs were reviewed and adapted before use.",
+    "student_name": "Bhavani Shanker",
+    "roll_number": "230138",
+    "date": "2026-03-11"
   }
-]
+}

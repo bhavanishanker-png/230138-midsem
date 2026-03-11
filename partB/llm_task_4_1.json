@@ -1,42 +1,58 @@
-[
-  {
-    "task_tag": "Task 4.1",
-    "prompt": "Outline for report.pdf sections.",
-    "llm_response_summary": "Summary, reproduction, ablations, failure, reflection.",
-    "code_used_verbatim": false,
-    "student_modification": "Used structure, wrote content from notebooks.",
-    "timestamp": "2026-03-09T09:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.1",
-    "prompt": "Help with paper summary paragraph.",
-    "llm_response_summary": "Key contributions in 150 words.",
-    "code_used_verbatim": false,
-    "student_modification": "Rewrote in own words.",
-    "timestamp": "2026-03-09T10:15:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.1",
-    "prompt": "What to include in reflection section?",
-    "llm_response_summary": "Surprises, limitations, future ideas.",
-    "code_used_verbatim": false,
-    "student_modification": "Personal insights on probabilistic view.",
-    "timestamp": "2026-03-09T11:30:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.1",
-    "prompt": "Discuss gaps between my results and paper.",
-    "llm_response_summary": "Honest commentary on differences.",
-    "code_used_verbatim": false,
-    "student_modification": "Included in reproduction section.",
-    "timestamp": "2026-03-09T12:45:00+05:30"
-  },
-  {
-    "task_tag": "Task 4.1",
-    "prompt": "Ablation findings in report.",
-    "llm_response_summary": "Reveal component contributions.",
-    "code_used_verbatim": false,
-    "student_modification": "Summarized from Task 3.",
-    "timestamp": "2026-03-09T14:00:00+05:30"
+{
+  "task_tag": "Task 4.1",
+  "interactions": [
+    {
+      "task_tag": "Task 4.1",
+      "prompt": "Outline for report.pdf sections.",
+      "llm_response_summary": "Summary, reproduction, ablations, failure, reflection.",
+      "code_used_verbatim": false,
+      "student_modification": "Used structure, wrote content from notebooks.",
+      "timestamp": "2026-03-09T09:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.1",
+      "prompt": "Help with paper summary paragraph.",
+      "llm_response_summary": "Key contributions in 150 words.",
+      "code_used_verbatim": false,
+      "student_modification": "Rewrote in own words.",
+      "timestamp": "2026-03-09T10:15:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.1",
+      "prompt": "What to include in reflection section?",
+      "llm_response_summary": "Surprises, limitations, future ideas.",
+      "code_used_verbatim": false,
+      "student_modification": "Personal insights on probabilistic view.",
+      "timestamp": "2026-03-09T11:30:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.1",
+      "prompt": "Discuss gaps between my results and paper.",
+      "llm_response_summary": "Honest commentary on differences.",
+      "code_used_verbatim": false,
+      "student_modification": "Included in reproduction section.",
+      "timestamp": "2026-03-09T12:45:00+05:30"
+    },
+    {
+      "task_tag": "Task 4.1",
+      "prompt": "Ablation findings in report.",
+      "llm_response_summary": "Reveal component contributions.",
+      "code_used_verbatim": false,
+      "student_modification": "Summarized from Task 3.",
+      "timestamp": "2026-03-09T14:00:00+05:30"
+    }
+  ],
+  "top_5_prompts": [
+    "Outline for report.pdf sections.",
+    "Help with paper summary paragraph.",
+    "What to include in reflection section?",
+    "Discuss gaps between my results and paper.",
+    "Ablation findings in report."
+  ],
+  "student_verification": {
+    "declaration": "I verify that all LLM interactions for Task 4.1 are logged above. All outputs were reviewed and adapted before use.",
+    "student_name": "Bhavani Shanker",
+    "roll_number": "230138",
+    "date": "2026-03-11"
   }
-]
+}

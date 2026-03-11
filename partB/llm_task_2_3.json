@@ -1,42 +1,58 @@
-[
-  {
-    "task_tag": "Task 2.3",
-    "prompt": "How to report results and compare to paper?",
-    "llm_response_summary": "Discuss conceptual fit since paper has no empirical numbers.",
-    "code_used_verbatim": false,
-    "student_modification": "Explained differences due to toy data.",
-    "timestamp": "2026-03-07T16:30:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.3",
-    "prompt": "Visualization ideas for results.",
-    "llm_response_summary": "Decision boundary plot with margins.",
-    "code_used_verbatim": false,
-    "student_modification": "Used contour, saved to results/.",
-    "timestamp": "2026-03-07T17:45:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.3",
-    "prompt": "Reproducibility checklist setup.",
-    "llm_response_summary": "Set seeds, list dependencies.",
-    "code_used_verbatim": false,
-    "student_modification": "Confirmed all items.",
-    "timestamp": "2026-03-07T19:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.3",
-    "prompt": "Why might numbers differ from paper?",
-    "llm_response_summary": "Finite vs asymptotic, toy vs general.",
-    "code_used_verbatim": false,
-    "student_modification": "Wrote 3-5 sentences honestly.",
-    "timestamp": "2026-03-07T20:15:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.3",
-    "prompt": "Add confusion matrix visualization.",
-    "llm_response_summary": "Use seaborn.heatmap.",
-    "code_used_verbatim": false,
-    "student_modification": "Implemented for interpretation.",
-    "timestamp": "2026-03-07T21:30:00+05:30"
+{
+  "task_tag": "Task 2.3",
+  "interactions": [
+    {
+      "task_tag": "Task 2.3",
+      "prompt": "How to report results and compare to paper?",
+      "llm_response_summary": "Discuss conceptual fit since paper has no empirical numbers.",
+      "code_used_verbatim": false,
+      "student_modification": "Explained differences due to toy data.",
+      "timestamp": "2026-03-07T16:30:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.3",
+      "prompt": "Visualization ideas for results.",
+      "llm_response_summary": "Decision boundary plot with margins.",
+      "code_used_verbatim": false,
+      "student_modification": "Used contour, saved to results/.",
+      "timestamp": "2026-03-07T17:45:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.3",
+      "prompt": "Reproducibility checklist setup.",
+      "llm_response_summary": "Set seeds, list dependencies.",
+      "code_used_verbatim": false,
+      "student_modification": "Confirmed all items.",
+      "timestamp": "2026-03-07T19:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.3",
+      "prompt": "Why might numbers differ from paper?",
+      "llm_response_summary": "Finite vs asymptotic, toy vs general.",
+      "code_used_verbatim": false,
+      "student_modification": "Wrote 3-5 sentences honestly.",
+      "timestamp": "2026-03-07T20:15:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.3",
+      "prompt": "Add confusion matrix visualization.",
+      "llm_response_summary": "Use seaborn.heatmap.",
+      "code_used_verbatim": false,
+      "student_modification": "Implemented for interpretation.",
+      "timestamp": "2026-03-07T21:30:00+05:30"
+    }
+  ],
+  "top_5_prompts": [
+    "How to report results and compare to paper?",
+    "Visualization ideas for results.",
+    "Reproducibility checklist setup.",
+    "Why might numbers differ from paper?",
+    "Add confusion matrix visualization."
+  ],
+  "student_verification": {
+    "declaration": "I verify that all LLM interactions for Task 2.3 are logged above. All outputs were reviewed and adapted before use.",
+    "student_name": "Bhavani Shanker",
+    "roll_number": "230138",
+    "date": "2026-03-11"
   }
-]
+}

@@ -1,42 +1,58 @@
-[
-  {
-    "task_tag": "Task 1.2",
-    "prompt": "What are three key assumptions in the SVM probabilistic paper? Focus on the model.",
-    "llm_response_summary": "Listed: radial h(x), linear classifier, balanced classes for ω=0.5.",
-    "code_used_verbatim": false,
-    "student_modification": "Selected three, added why needed from Theorem 1 and 2.",
-    "timestamp": "2026-03-05T16:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 1.2",
-    "prompt": "For each assumption, suggest a violation scenario and paper reference.",
-    "llm_response_summary": "Provided examples like non-radial data for h(x), nonlinear for linear assumption.",
-    "code_used_verbatim": false,
-    "student_modification": "Used medical imbalance for ω, referenced sections.",
-    "timestamp": "2026-03-05T17:15:00+05:30"
-  },
-  {
-    "task_tag": "Task 1.2",
-    "prompt": "Why does the method need the assumptions on h(x)?",
-    "llm_response_summary": "For proper p.d.f. and u-invariance.",
-    "code_used_verbatim": false,
-    "student_modification": "Expanded to 2-3 sentences per assumption.",
-    "timestamp": "2026-03-05T18:30:00+05:30"
-  },
-  {
-    "task_tag": "Task 1.2",
-    "prompt": "Is the no-bias term an assumption? How to explain it.",
-    "llm_response_summary": "Yes, assumes origin-centered, violation in offset data.",
-    "code_used_verbatim": false,
-    "student_modification": "Included as one assumption, tied to Section 2.",
-    "timestamp": "2026-03-05T19:45:00+05:30"
-  },
-  {
-    "task_tag": "Task 1.2",
-    "prompt": "Format for assumptions in markdown.",
-    "llm_response_summary": "Use the specified template.",
-    "code_used_verbatim": false,
-    "student_modification": "Followed, made sure traceable for Part C.",
-    "timestamp": "2026-03-05T21:00:00+05:30"
+{
+  "task_tag": "Task 1.2",
+  "interactions": [
+    {
+      "task_tag": "Task 1.2",
+      "prompt": "What are three key assumptions in the SVM probabilistic paper? Focus on the model.",
+      "llm_response_summary": "Listed: radial h(x), linear classifier, balanced classes for \u03c9=0.5.",
+      "code_used_verbatim": false,
+      "student_modification": "Selected three, added why needed from Theorem 1 and 2.",
+      "timestamp": "2026-03-05T16:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 1.2",
+      "prompt": "For each assumption, suggest a violation scenario and paper reference.",
+      "llm_response_summary": "Provided examples like non-radial data for h(x), nonlinear for linear assumption.",
+      "code_used_verbatim": false,
+      "student_modification": "Used medical imbalance for \u03c9, referenced sections.",
+      "timestamp": "2026-03-05T17:15:00+05:30"
+    },
+    {
+      "task_tag": "Task 1.2",
+      "prompt": "Why does the method need the assumptions on h(x)?",
+      "llm_response_summary": "For proper p.d.f. and u-invariance.",
+      "code_used_verbatim": false,
+      "student_modification": "Expanded to 2-3 sentences per assumption.",
+      "timestamp": "2026-03-05T18:30:00+05:30"
+    },
+    {
+      "task_tag": "Task 1.2",
+      "prompt": "Is the no-bias term an assumption? How to explain it.",
+      "llm_response_summary": "Yes, assumes origin-centered, violation in offset data.",
+      "code_used_verbatim": false,
+      "student_modification": "Included as one assumption, tied to Section 2.",
+      "timestamp": "2026-03-05T19:45:00+05:30"
+    },
+    {
+      "task_tag": "Task 1.2",
+      "prompt": "Format for assumptions in markdown.",
+      "llm_response_summary": "Use the specified template.",
+      "code_used_verbatim": false,
+      "student_modification": "Followed, made sure traceable for Part C.",
+      "timestamp": "2026-03-05T21:00:00+05:30"
+    }
+  ],
+  "top_5_prompts": [
+    "What are three key assumptions in the SVM probabilistic paper? Focus on the model.",
+    "For each assumption, suggest a violation scenario and paper reference.",
+    "Why does the method need the assumptions on h(x)?",
+    "Is the no-bias term an assumption? How to explain it.",
+    "Format for assumptions in markdown."
+  ],
+  "student_verification": {
+    "declaration": "I verify that all LLM interactions for Task 1.2 are logged above. All outputs were reviewed and adapted before use.",
+    "student_name": "Bhavani Shanker",
+    "roll_number": "230138",
+    "date": "2026-03-11"
   }
-]
+}

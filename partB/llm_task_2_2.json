@@ -1,50 +1,66 @@
-[
-  {
-    "task_tag": "Task 2.2",
-    "prompt": "How to implement linear SVM without bias in sklearn?",
-    "llm_response_summary": "Use LinearSVC(fit_intercept=False).",
-    "code_used_verbatim": false,
-    "student_modification": "Added explanation tying to paper's Eq 1.",
-    "timestamp": "2026-03-07T09:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.2",
-    "prompt": "Which contribution to reproduce? Suggest one.",
-    "llm_response_summary": "ML equivalence from Theorem 4.",
-    "code_used_verbatim": false,
-    "student_modification": "Chose that, used accuracy metric.",
-    "timestamp": "2026-03-07T10:15:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.2",
-    "prompt": "Code for computing hinge loss in numpy?",
-    "llm_response_summary": "np.maximum(0, 1 - y * decision).",
-    "code_used_verbatim": false,
-    "student_modification": "Integrated, cited Section 2.",
-    "timestamp": "2026-03-07T11:30:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.2",
-    "prompt": "Explain code blocks with paper references.",
-    "llm_response_summary": "2-3 sentences per block.",
-    "code_used_verbatim": false,
-    "student_modification": "Wrote all in plain English.",
-    "timestamp": "2026-03-07T12:45:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.2",
-    "prompt": "Handle hyperparameter λ in code.",
-    "llm_response_summary": "Use C=1/λ in LinearSVC.",
-    "code_used_verbatim": false,
-    "student_modification": "Added grid search.",
-    "timestamp": "2026-03-07T14:00:00+05:30"
-  },
-  {
-    "task_tag": "Task 2.2",
-    "prompt": "Demonstrate probabilistic outputs.",
-    "llm_response_summary": "Implement Eq 10 manually.",
-    "code_used_verbatim": false,
-    "student_modification": "Added to notebook with explanation.",
-    "timestamp": "2026-03-07T15:15:00+05:30"
+{
+  "task_tag": "Task 2.2",
+  "interactions": [
+    {
+      "task_tag": "Task 2.2",
+      "prompt": "How to implement linear SVM without bias in sklearn?",
+      "llm_response_summary": "Use LinearSVC(fit_intercept=False).",
+      "code_used_verbatim": false,
+      "student_modification": "Added explanation tying to paper's Eq 1.",
+      "timestamp": "2026-03-07T09:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.2",
+      "prompt": "Which contribution to reproduce? Suggest one.",
+      "llm_response_summary": "ML equivalence from Theorem 4.",
+      "code_used_verbatim": false,
+      "student_modification": "Chose that, used accuracy metric.",
+      "timestamp": "2026-03-07T10:15:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.2",
+      "prompt": "Code for computing hinge loss in numpy?",
+      "llm_response_summary": "np.maximum(0, 1 - y * decision).",
+      "code_used_verbatim": false,
+      "student_modification": "Integrated, cited Section 2.",
+      "timestamp": "2026-03-07T11:30:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.2",
+      "prompt": "Explain code blocks with paper references.",
+      "llm_response_summary": "2-3 sentences per block.",
+      "code_used_verbatim": false,
+      "student_modification": "Wrote all in plain English.",
+      "timestamp": "2026-03-07T12:45:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.2",
+      "prompt": "Handle hyperparameter \u03bb in code.",
+      "llm_response_summary": "Use C=1/\u03bb in LinearSVC.",
+      "code_used_verbatim": false,
+      "student_modification": "Added grid search.",
+      "timestamp": "2026-03-07T14:00:00+05:30"
+    },
+    {
+      "task_tag": "Task 2.2",
+      "prompt": "Demonstrate probabilistic outputs.",
+      "llm_response_summary": "Implement Eq 10 manually.",
+      "code_used_verbatim": false,
+      "student_modification": "Added to notebook with explanation.",
+      "timestamp": "2026-03-07T15:15:00+05:30"
+    }
+  ],
+  "top_5_prompts": [
+    "How to implement linear SVM without bias in sklearn?",
+    "Which contribution to reproduce? Suggest one.",
+    "Code for computing hinge loss in numpy?",
+    "Explain code blocks with paper references.",
+    "Handle hyperparameter \u03bb in code."
+  ],
+  "student_verification": {
+    "declaration": "I verify that all LLM interactions for Task 2.2 are logged above. All outputs were reviewed and adapted before use.",
+    "student_name": "Bhavani Shanker",
+    "roll_number": "230138",
+    "date": "2026-03-11"
   }
-]
+}
